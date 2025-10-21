@@ -9,5 +9,6 @@ Mil Sabores Logo
 
 ## La barra de navegacion es capaz de ajustarse a mobile y otros dispositivos, asi como el resto de la pagina
 <img width="422" height="635" alt="image" src="https://github.com/user-attachments/assets/f0d6c571-7a7e-45e6-b5fc-9030adee9839" />
+
 ## Tiene un pequeño resumen de "Nosotros"
 <img width="1409" height="767" alt="image" src="https://github.com/user-attachments/assets/620d5063-cbc4-4b8a-8315-2c468c7e95ad" />
