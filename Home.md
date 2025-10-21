@@ -12,3 +12,6 @@ Mil Sabores Logo
 
 ## Tiene un pequeño resumen de "Nosotros"
 <img width="1409" height="767" alt="image" src="https://github.com/user-attachments/assets/620d5063-cbc4-4b8a-8315-2c468c7e95ad" />
+
+## Tiene un apartado de Productos (en el futuro tiene que ser solo los que tengan oferta)
+<img width="1440" height="724" alt="image" src="https://github.com/user-attachments/assets/e92531aa-ebff-4e1e-9f35-10ce8bb609e9" />
