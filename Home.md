@@ -15,3 +15,6 @@ Mil Sabores Logo
 
 ## Tiene un apartado de Productos (en el futuro tiene que ser solo los que tengan oferta)
 <img width="1440" height="724" alt="image" src="https://github.com/user-attachments/assets/e92531aa-ebff-4e1e-9f35-10ce8bb609e9" />
+
+## Tiene un footer con links y un registro de noticias, tambien un boton para regresar a el inicio de la pagina 
+<img width="1438" height="601" alt="image" src="https://github.com/user-attachments/assets/5103845d-1c58-4ebf-96f6-2e8a8bfb450c" />
